@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:ED8B00&height=190&section=header&text=Hello%2C%20World!&fontSize=58&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" alt="Hello, World!"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:ED8B00&height=190&section=header&text=Hello%2C%20Coder!&fontSize=58&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" alt="Hello, Coder!"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=ED8B00&center=true&vCenter=true&width=700&height=50&lines=System.out.println(%22Hello%2C+World!%22)%3B;I%27m+Ahmad+Elymany;Java+Learner;Building+Java+projects" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=ED8B00&center=true&vCenter=true&width=700&height=50&lines=System.out.println(%22Hello%2C+Coder!%22)%3B;I%27m+Ahmad+Elymany;Java+Learner;Building+Java+projects" alt="Typing animation"/>
 
-<h1>أحمد اليماني</h1>
-<p>☕ بتعلّم جافا، وهنزّل هنا مشاريعي خطوة بخطوة</p>
+<h1>Ahmad Elymany 🔥</h1>
+<p>☕ Learning Java &nbsp;•&nbsp; Building projects step by step</p>
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
@@ -24,7 +24,7 @@
 public class Main {
     public static void main(String[] args) {
         String name = "Ahmad Elymany";
-        System.out.println("Hello, I'm " + name + " ☕");
+        System.out.println("Hello, I'm " + name + " ☕🔥");
     }
 }
 ```
@@ -39,13 +39,13 @@ public class Main {
 
 <div align="center">
 
-### 🧰 الأدوات
+### 🧰 Tech Stack
 
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
 
-### 📈 إحصائيات GitHub
+### 📈 GitHub Stats
 
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=AhmadElymany&show_icons=true&hide_border=true&bg_color=0F172A&title_color=ED8B00&icon_color=5382A1&text_color=E2E8F0" width="48%" alt="GitHub Stats"/>
