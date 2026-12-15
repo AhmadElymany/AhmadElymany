@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/AhmadElymany/AhmadElymany/blob/main/hello-coder.gif?raw=true" width="100%" alt="Hello, Coder!"/>
+<img src="https://github.com/AhmadElymany/AhmadElymany/blob/main/hello-coder-blue.gif?raw=true" width="100%" alt="Hello, Coder!"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=ED8B00&center=true&vCenter=true&width=700&height=50&lines=System.out.println(%22Hello%2C+Coder!%22)%3B;I%27m+Ahmad+Elymany;Java+Learner;Building+Java+projects" alt="Typing animation"/>
 
